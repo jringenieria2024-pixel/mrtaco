@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="es-GT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mr. Taco Mexican Food | Antigua Guatemala</title>
+  <meta name="description" content="Comida mexicana en Antigua Guatemala. Encuentra Mr. Taco Mexican Food en 5a Calle Oriente 12 y solicita tu mesa o pedido por WhatsApp." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rye&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Encabezado -->
+  <header class="header">
+    <div class="contenedor header-contenido">
+      <a href="#inicio" class="logo" aria-label="Inicio Mr. Taco Mexican Food">
+        <img
+          src="logo-mr-taco.jpg"
+          alt="Logo Mr. Taco Mexican Food"
+          class="logo-img"
+        />
+      </a>
+      <nav class="nav">
+        <a href="#menu">Men&uacute;</a>
+        <a href="#acciones">Reservar y Pedidos</a>
+        <a href="#ubicacion">Ubicaci&oacute;n</a>
+      </nav>
+      <a
+        href="https://wa.me/50212345678?text=Hola%20Mr.%20Taco%2C%20me%20gustar%C3%ADa%20hacer%20una%20consulta."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn-wa-sm"
+      >
+        WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <!-- Portada / Hero -->
+  <section id="inicio" class="hero">
+    <div class="contenedor hero-grid">
+      <div class="hero-texto">
+        <p class="hero-etiqueta">
+          <span class="hero-linea"></span>
+          TU TAQUER&Iacute;A, TU MESA
+        </p>
+
+        <h1 class="hero-titulo">
+          UN TACO.<br />
+          <span class="hero-rojo">Y YA,</span><br />
+          EST&Aacute;S EN<br />
+          CASA.
+        </h1>
+
+        <p class="hero-descripcion">
+          Comida mexicana en el coraz&oacute;n de Antigua. Ven por
+          unos tacos y pregunta por los antojos disponibles.
+        </p>
+
+        <div class="hero-botones">
+          <a href="#menu" class="btn-hero-rojo">
+            ANTOJO POR AQU&Iacute; <span aria-hidden="true">&#8595;</span>
+          </a>
+          <a href="#acciones" class="btn-hero-texto">
+            Ven con los tuyos <span aria-hidden="true">&#8594;</span>
+          </a>
+        </div>
+
+        <p class="hero-meta">
+          <span class="hero-reloj" aria-hidden="true">&#9202;</span>
+          <span>HORARIO: CONFIRMAR POR WHATSAPP</span>
+          <span class="hero-punto" aria-hidden="true">&bull;</span>
+          <span>5A CALLE ORIENTE 12</span>
+        </p>
+      </div>
+
+      <div class="hero-imagen-wrap">
+        <span class="hero-asterisco" aria-hidden="true">*</span>
+
+        <img
+          src="mr-taco-mural.jpg"
+          alt="Mr. Taco Mexican Food Antigua Guatemala"
+          class="hero-foto"
+        />
+
+        <div class="hero-pie-foto">
+          <div>
+            <span>MR. TACO</span><br />
+            <span>ANTIGUA GUATEMALA</span>
+          </div>
+          <span class="hero-flecha" aria-hidden="true">&#8600;</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menú interactivo con cinta animada y 3 pestañas en CSS puro -->
+  <section id="menu" class="menu-oscuro">
+    <!-- Cinta animada hacia la izquierda -->
+    <div class="cinta-marquee" aria-hidden="true">
+      <div class="cinta-track">
+        <div class="cinta-grupo">
+          <span class="cinta-asterisco">*</span>
+          <span class="cinta-texto">ANTIGUA</span>
+          <span class="cinta-asterisco">*</span>
+          <span class="cinta-texto">MESA CON LOS TUYOS</span>
+          <span class="cinta-asterisco">*</span>
+          <span class="cinta-texto">COMIDA MEXICANA</span>
+          <span class="cinta-asterisco">*</span>
+          <span class="cinta-texto">TACOS</span>
+          <span class="cinta-asterisco">*</span>
+          <span class="cinta-texto">SALSA</span>
+        </div>
+        <div class="cinta-grupo">
+          <span class="cinta-asterisco">*</span>
+          <span class="cinta-texto">ANTIGUA</span>
+          <span class="cinta-asterisco">*</span>
+          <span class="cinta-texto">MESA CON LOS TUYOS</span>
+          <span class="cinta-asterisco">*</span>
+          <span class="cinta-texto">COMIDA MEXICANA</span>
+          <span class="cinta-asterisco">*</span>
+          <span class="cinta-texto">TACOS</span>
+          <span class="cinta-asterisco">*</span>
+          <span class="cinta-texto">SALSA</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="contenedor seccion-menu-interior">
+      <div class="menu-cabecera-referencia">
+        <div>
+          <p class="menu-subetiqueta">
+            <span class="menu-linea-dorada"></span>
+            LA CARTA DE MR. TACO
+          </p>
+          <h2 class="menu-titulo-principal">
+            <span>Sabores</span>
+            <span class="menu-titulo-rojo">de la casa.</span>
+          </h2>
+        </div>
+
+        <p class="menu-descripcion-lateral">
+          Explora el men&uacute; por pesta&ntilde;as y consulta la<br />
+          disponibilidad directamente con el restaurante.
+        </p>
+      </div>
+
+      <div class="menu-tabs-wrapper">
+        <input type="radio" name="menu-tab" id="menu-tab-1" class="menu-radio" checked />
+        <input type="radio" name="menu-tab" id="menu-tab-2" class="menu-radio" />
+        <input type="radio" name="menu-tab" id="menu-tab-3" class="menu-radio" />
+
+        <!-- Barra de 3 pestañas -->
+        <div class="menu-tabs-bar" role="tablist">
+          <label for="menu-tab-1" class="menu-tab-btn">
+            <span class="tab-num">01</span>
+            <span class="tab-textos">
+              <strong>Tacos + Quesadillas</strong>
+              <small>2 CATEGOR&Iacute;AS</small>
+            </span>
+          </label>
+
+          <label for="menu-tab-2" class="menu-tab-btn">
+            <span class="tab-num">02</span>
+            <span class="tab-textos">
+              <strong>Machetes</strong>
+              <small>2 CATEGOR&Iacute;AS</small>
+            </span>
+          </label>
+
+          <label for="menu-tab-3" class="menu-tab-btn">
+            <span class="tab-num">03</span>
+            <span class="tab-textos">
+              <strong>Burritos y Papas Rellenas</strong>
+              <small>2 CATEGOR&Iacute;AS</small>
+            </span>
+          </label>
+        </div>
+
+        <!-- Panel 01: Tacos + Quesadillas -->
+        <div class="menu-panel panel-menu-1">
+          <div class="dos-tarjetas">
+            <article class="tarjeta-menu">
+              <div class="tarjeta-meta">
+                <span>01 / EN ESTA PESTA&Ntilde;A</span>
+                <span>6 OPCIONES</span>
+              </div>
+              <h3 class="titulo-categoria">Tacos</h3>
+              <ul class="lista-precios">
+                <li><span>Mar y tierra</span><strong>Q 70.00</strong></li>
+                <li><span>Asada de res</span><strong>Q 60.00</strong></li>
+                <li><span>Birria</span><strong>Q 60.00</strong></li>
+                <li><span>Pastor</span><strong>Q 50.00</strong></li>
+                <li><span>Pollo</span><strong>Q 50.00</strong></li>
+                <li><span>Vegan</span><strong>Q 50.00</strong></li>
+              </ul>
+            </article>
+
+            <article class="tarjeta-menu">
+              <div class="tarjeta-meta">
+                <span>02 / EN ESTA PESTA&Ntilde;A</span>
+                <span>6 OPCIONES</span>
+              </div>
+              <h3 class="titulo-categoria">Quesadillas</h3>
+              <ul class="lista-precios">
+                <li><span>Mar y tierra</span><strong>Q 75.00</strong></li>
+                <li><span>Asada de res</span><strong>Q 65.00</strong></li>
+                <li><span>Birria</span><strong>Q 65.00</strong></li>
+                <li><span>Pastor</span><strong>Q 55.00</strong></li>
+                <li><span>Pollo</span><strong>Q 55.00</strong></li>
+                <li><span>Vegan</span><strong>Q 55.00</strong></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <!-- Panel 02: Machetes -->
+        <div class="menu-panel panel-menu-2">
+          <div class="dos-tarjetas">
+            <article class="tarjeta-menu">
+              <div class="tarjeta-meta">
+                <span>01 / EN ESTA PESTA&Ntilde;A</span>
+                <span>5 OPCIONES</span>
+              </div>
+              <h3 class="titulo-categoria">Machete de 30 cm</h3>
+              <ul class="lista-precios">
+                <li><span>Mar y tierra</span><strong>Q 75.00</strong></li>
+                <li><span>Birria</span><strong>Q 70.00</strong></li>
+                <li><span>Pastor</span><strong>Q 55.00</strong></li>
+                <li><span>Pollo</span><strong>Q 55.00</strong></li>
+                <li><span>Vegan</span><strong>Q 55.00</strong></li>
+              </ul>
+            </article>
+
+            <article class="tarjeta-menu">
+              <div class="tarjeta-meta">
+                <span>02 / EN ESTA PESTA&Ntilde;A</span>
+                <span>5 OPCIONES</span>
+              </div>
+              <h3 class="titulo-categoria">Machete de 60 cm</h3>
+              <ul class="lista-precios">
+                <li><span>Mar y tierra</span><strong>Q 150.00</strong></li>
+                <li><span>Birria</span><strong>Q 140.00</strong></li>
+                <li><span>Pastor</span><strong>Q 110.00</strong></li>
+                <li><span>Pollo</span><strong>Q 110.00</strong></li>
+                <li><span>Vegan</span><strong>Q 110.00</strong></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <!-- Panel 03: Burritos y Papas Rellenas -->
+        <div class="menu-panel panel-menu-3">
+          <div class="dos-tarjetas">
+            <article class="tarjeta-menu">
+              <div class="tarjeta-meta">
+                <span>01 / EN ESTA PESTA&Ntilde;A</span>
+                <span>5 OPCIONES</span>
+              </div>
+              <h3 class="titulo-categoria">Burritos</h3>
+              <ul class="lista-precios">
+                <li><span>Mar y tierra</span><strong>Q 60.00</strong></li>
+                <li><span>Birria</span><strong>Q 55.00</strong></li>
+                <li><span>Pastor</span><strong>Q 50.00</strong></li>
+                <li><span>Pollo</span><strong>Q 50.00</strong></li>
+                <li><span>Vegan</span><strong>Q 50.00</strong></li>
+              </ul>
+            </article>
+
+            <article class="tarjeta-menu">
+              <div class="tarjeta-meta">
+                <span>02 / EN ESTA PESTA&Ntilde;A</span>
+                <span>5 OPCIONES</span>
+              </div>
+              <h3 class="titulo-categoria">Papas rellenas</h3>
+              <ul class="lista-precios">
+                <li><span>Mar y tierra</span><strong>Q 65.00</strong></li>
+                <li><span>Birria</span><strong>Q 60.00</strong></li>
+                <li><span>Pastor</span><strong>Q 55.00</strong></li>
+                <li><span>Pollo</span><strong>Q 55.00</strong></li>
+                <li><span>Vegan</span><strong>Q 55.00</strong></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <!-- Pie inferior del menú -->
+        <div class="menu-nota-inferior">
+          <p>Precios en quetzales &middot; Consulta disponibilidad con el restaurante.</p>
+          <a
+            href="https://wa.me/50212345678?text=Hola%20Mr.%20Taco%2C%20quiero%20consultar%20disponibilidad%20y%20precios%20del%20men%C3%BA."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="link-consultar-wa"
+          >
+            CONSULTAR POR WHATSAPP &#8599;
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reservar y Pedidos en CSS puro -->
+  <section id="acciones" class="seccion seccion-alt">
+    <div class="contenedor">
+      <div class="encabezado-seccion">
+        <h2>Reservar y Pedidos</h2>
+        <p>Selecciona la pesta&ntilde;a que necesites y env&iacute;a tu solicitud por WhatsApp.</p>
+      </div>
+
+      <div class="tabs-caja">
+        <input type="radio" name="pestana-mr-taco" id="tab-reservar" class="tab-input" checked />
+        <input type="radio" name="pestana-mr-taco" id="tab-entrega" class="tab-input" />
+
+        <div class="tabs-bar">
+          <label for="tab-reservar" class="tab-btn">Reservar Mesa</label>
+          <label for="tab-entrega" class="tab-btn">Pedido para Entrega</label>
+        </div>
+
+        <!-- Pestaña 1: Reservar Mesa con tarjeta roja y ventana Pide tu mesa -->
+        <div class="tab-contenido contenido-reservar">
+          <article class="tarjeta-pandilla-roja">
+            <span class="pandilla-asterisco" aria-hidden="true">*</span>
+            <span class="pandilla-aro" aria-hidden="true"></span>
+
+            <h3 class="pandilla-titulo">
+              &iquest;Vienes con<br />
+              toda la <span class="pandilla-amarillo">banda?</span>
+            </h3>
+
+            <details class="modal-mesa-details">
+              <summary class="btn-solicita-mesa">
+                <span>Solicita una mesa</span>
+                <span aria-hidden="true">&#8594;</span>
+              </summary>
+
+              <div class="modal-mesa-backdrop">
+                <div class="modal-mesa-caja" role="dialog" aria-modal="true" aria-label="Pide tu mesa">
+                  <label for="cerrar-mesa-1" class="modal-cerrar" aria-label="Cerrar ventana">&#10005;</label>
+                  <input type="checkbox" id="cerrar-mesa-1" class="modal-toggle-cierre" />
+
+                  <p class="modal-subetiqueta">
+                    <span class="modal-linea-roja"></span>
+                    NOS ENCANTAR&Aacute; RECIBIRTE
+                  </p>
+
+                  <h4 class="modal-titulo">
+                    <span>Pide tu</span>
+                    <span class="modal-titulo-rojo">mesa.</span>
+                  </h4>
+
+                  <p class="modal-descripcion">
+                    Cu&eacute;ntanos cu&aacute;ndo vienes y enviaremos tu solicitud por
+                    WhatsApp.
+                  </p>
+
+                  <form class="modal-form" action="#" method="get">
+                    <div class="modal-campo">
+                      <label for="mesa-nombre">TU NOMBRE</label>
+                      <input
+                        type="text"
+                        id="mesa-nombre"
+                        name="nombre"
+                        placeholder="&iquest;C&oacute;mo te llamas?"
+                      />
+                    </div>
+
+                    <div class="modal-dos-cols">
+                      <div class="modal-campo">
+                        <label for="mesa-dia">D&Iacute;A</label>
+                        <input type="date" id="mesa-dia" name="dia" />
+                      </div>
+
+                      <div class="modal-campo">
+                        <label for="mesa-hora">HORA</label>
+                        <input type="time" id="mesa-hora" name="hora" />
+                      </div>
+                    </div>
+
+                    <p class="modal-sucursal">
+                      <span aria-hidden="true">&#128205;</span>
+                      <span>Sucursal: Antigua Guatemala &middot; 5a Calle Oriente 12</span>
+                    </p>
+
+                    <div class="modal-personas-box">
+                      <span class="modal-personas-label">PERSONAS</span>
+                      <div class="modal-personas-controles">
+                        <span class="modal-paso" aria-hidden="true">&minus;</span>
+                        <input
+                          type="number"
+                          id="mesa-personas"
+                          name="personas"
+                          value="2"
+                          min="1"
+                          max="30"
+                          aria-label="Cantidad de personas"
+                        />
+                        <span class="modal-paso" aria-hidden="true">+</span>
+                      </div>
+                    </div>
+
+                    <div class="modal-campo">
+                      <label for="mesa-nota">
+                        NOTA<br />
+                        <small>(opcional)</small>
+                      </label>
+                      <textarea
+                        id="mesa-nota"
+                        name="nota"
+                        rows="3"
+                        placeholder="Una ocasi&oacute;n especial, silla para beb&eacute;..."
+                      ></textarea>
+                    </div>
+
+                    <div class="modal-aviso">
+                      <p>
+                        Importante: esto env&iacute;a una solicitud, no confirma la reserva. Mister Taco te
+                        responder&aacute; por WhatsApp para confirmar disponibilidad.
+                      </p>
+                    </div>
+
+                    <a
+                      href="https://wa.me/50212345678?text=Hola%20Mr.%20Taco%2C%20quiero%20solicitar%20una%20mesa%20en%20Antigua%20Guatemala%20(5a%20Calle%20Oriente%2012)."
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn-enviar-wa-modal"
+                    >
+                      ENVIAR SOLICITUD POR WHATSAPP <span aria-hidden="true">&#8599;</span>
+                    </a>
+                  </form>
+                </div>
+              </div>
+            </details>
+
+            <p class="pandilla-nota">Te confirmamos por WhatsApp.</p>
+          </article>
+        </div>
+
+        <!-- Pestaña 2: Pedido para Entrega -->
+        <div class="tab-contenido contenido-entrega">
+          <h3>Pedir para entrega</h3>
+          <p>
+            Escr&iacute;benos qu&eacute; platillos deseas, tu direcci&oacute;n de entrega y tu nombre para coordinar el env&iacute;o.
+          </p>
+          <a
+            href="https://wa.me/50212345678?text=Hola%20Mr.%20Taco%2C%20quiero%20hacer%20un%20pedido%20para%20entrega.%20Platillos%3A%20____%2C%20Direcci%C3%B3n%3A%20____%2C%20Nombre%3A%20____"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-wa"
+          >
+            Pedir por WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ubicación: Nos vemos en Antigua -->
+  <section id="ubicacion" class="seccion seccion-encuentro">
+    <div class="contenedor">
+      <div class="encuentro-cabecera">
+        <div>
+          <p class="encuentro-subetiqueta">
+            <span class="encuentro-linea-roja"></span>
+            UN PUNTO DE ENCUENTRO
+          </p>
+          <h2 class="encuentro-titulo">
+            <span>Nos vemos</span>
+            <span class="encuentro-titulo-rojo">en Antigua.</span>
+          </h2>
+        </div>
+
+        <p class="encuentro-descripcion">
+          Estamos en la 5a Calle Oriente 12. Confirma el
+          horario y la disponibilidad por WhatsApp antes de
+          visitarnos.
+        </p>
+      </div>
+
+      <article class="tarjeta-antigua-negra">
+        <div class="antigua-top">
+          <span class="antigua-kicker">MR. TACO MEXICAN FOOD</span>
+          <span class="antigua-pin" aria-hidden="true">&#128205;</span>
+        </div>
+
+        <div class="antigua-cuerpo">
+          <h3 class="antigua-ciudad">Antigua Guatemala</h3>
+          <p class="antigua-direccion">
+            5a Calle Oriente 12,<br />
+            Antigua Guatemala, Sacatep&eacute;quez 03001
+          </p>
+        </div>
+
+        <div class="antigua-horario">
+          <span><span aria-hidden="true">&#9202;</span> HORARIO</span>
+          <strong>12:00 PM &ndash; 9:00 PM</strong>
+        </div>
+
+        <a
+          href="https://www.google.com/maps/search/?api=1&query=5a+Calle+Oriente+12,+Antigua+Guatemala,+Sacatep%C3%A9quez+03001"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-como-llegar"
+        >
+          C&Oacute;MO LLEGAR <span aria-hidden="true">&#8599;</span>
+        </a>
+      </article>
+    </div>
+  </section>
+
+  <!-- Seccion 01 / La Casa: Un taco es para compartir -->
+  <section id="la-casa" class="seccion seccion-compartir">
+    <div class="contenedor">
+      <div class="compartir-top">
+        <span class="compartir-indice">01 / LA CASA</span>
+        <p class="compartir-lateral">
+          COMIDA SIN PRISA<br />
+          MESA CON LOS TUYOS
+        </p>
+      </div>
+
+      <div class="compartir-encabezado">
+        <h2 class="compartir-titulo">
+          UN TACO ES<br />
+          PARA COMPARTIR.
+        </h2>
+        <p class="compartir-subtitulo">
+          Hay d&iacute;as que solo se arreglan con tortilla, queso y salsa.
+        </p>
+      </div>
+
+      <div class="compartir-grid">
+        <figure class="compartir-card">
+          <img
+            src="lemon.jpg"
+            alt="La terraza del restaurante con luces y plantas"
+          />
+          <figcaption class="compartir-caption">
+            <span>LA TERRAZA</span>
+            <span>01</span>
+          </figcaption>
+        </figure>
+
+        <figure class="compartir-card">
+          <img
+            src="birria.jpg"
+            alt="Orden de tacos de birria con consom&eacute; y salsas"
+          />
+          <figcaption class="compartir-caption">
+            <span>BIRRIA PARA COMPARTIR</span>
+            <span>02</span>
+          </figcaption>
+        </figure>
+
+        <figure class="compartir-card">
+          <img
+            src="birria-grande.jpg"
+            alt="Birria especial de la casa"
+          />
+          <figcaption class="compartir-caption">
+            <span>BIRRIA DE LA CASA</span>
+            <span>03</span>
+          </figcaption>
+        </figure>
+
+        <figure class="compartir-card">
+          <img
+            src="cantarito.jpg"
+            alt="Cantarito fresco del restaurante"
+          />
+          <figcaption class="compartir-caption">
+            <span>CANTARITO FRESCO</span>
+            <span>04</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pie de página -->
+  <footer class="footer">
+    <div class="contenedor footer-contenido">
+      <p>&copy; 2026 Mr. Taco Mexican Food &middot; Antigua Guatemala</p>
+      <a
+        href="https://wa.me/50212345678"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        WhatsApp
+      </a>
+    </div>
+  </footer>
+
+</body>
+</html>
